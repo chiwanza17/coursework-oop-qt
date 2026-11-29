@@ -1,0 +1,1 @@
+No external images or fonts are included. All project source code in this package is newly written for this project. It depends on the C++ Task 1 sources already present in the user's existing repository.

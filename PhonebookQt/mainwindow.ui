@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1050</width><height>680</height></rect>
+  </property>
+  <property name="minimumSize">
+   <size><width>780</width><height>475</height></size>
+  </property>
+  <property name="windowTitle"><string>Telephone Directory — OOP[*]</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainVerticalLayout">
+    <property name="spacing"><number>10</number></property>
+    <property name="leftMargin"><number>16</number></property>
+    <property name="topMargin"><number>16</number></property>
+    <property name="rightMargin"><number>16</number></property>
+    <property name="bottomMargin"><number>16</number></property>
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="text"><string>Telephone Directory</string></property>
+      <property name="styleSheet"><string notr="true">font-size: 20px; font-weight: 650;</string></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="searchRow">
+      <item><widget class="QLineEdit" name="searchLineEdit">
+       <property name="placeholderText"><string>Search by name, surname, email, address or phone...</string></property>
+       <property name="clearButtonEnabled"><bool>true</bool></property>
+      </widget></item>
+      <item><widget class="QPushButton" name="searchButton"><property name="text"><string>Search</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableView" name="contactsTableView">
+      <property name="alternatingRowColors"><bool>true</bool></property>
+      <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+      <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+      <property name="sortingEnabled"><bool>true</bool></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="buttonsRow">
+      <item><widget class="QPushButton" name="addButton"><property name="text"><string>Add Contact</string></property></widget></item>
+      <item><widget class="QPushButton" name="editButton"><property name="text"><string>Edit Contact</string></property></widget></item>
+      <item><widget class="QPushButton" name="deleteButton"><property name="text"><string>Delete Contact</string></property></widget></item>
+      <item><widget class="QPushButton" name="saveButton"><property name="text"><string>Save Changes</string></property><property name="toolTip"><string>Save to the currently selected source, shown in the status bar</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="loadRow">
+      <item><widget class="QLabel" name="loadLabel"><property name="text"><string>LOAD:</string></property></widget></item>
+      <item><widget class="QPushButton" name="loadFileButton"><property name="text"><string>Load from File</string></property></widget></item>
+      <item><widget class="QPushButton" name="loadPostgresButton"><property name="text"><string>Load from PostgreSQL</string></property></widget></item>
+      <item><spacer name="loadSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>24</width><height>20</height></size></property></spacer></item>
+      <item><widget class="QPushButton" name="postgresSettingsButton"><property name="text"><string>Configure PostgreSQL...</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="saveRow">
+      <item><widget class="QLabel" name="saveLabel"><property name="text"><string>SAVE:</string></property></widget></item>
+      <item><widget class="QPushButton" name="saveFileButton"><property name="text"><string>Save to File</string></property></widget></item>
+      <item><widget class="QPushButton" name="savePostgresButton"><property name="text"><string>Save to PostgreSQL</string></property></widget></item>
+      <item><spacer name="saveSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>24</width><height>20</height></size></property></spacer></item>
+      <item><widget class="QLabel" name="hintLabel"><property name="text"><string>The two storage locations are independent.</string></property></widget></item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
